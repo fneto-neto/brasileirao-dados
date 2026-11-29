@@ -1,6 +1,6 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 17:25",
+ "atualizado_em": "29/11/2026 18:16",
  "fonte": "Opta (Stats Perform)",
  "artilheiros": [
   {
@@ -31,18 +31,18 @@
    "posicao": 5,
    "jogador": "Samuel Lino",
    "time": "Flamengo",
-   "gols": 13
-  },
-  {
-   "posicao": 6,
-   "jogador": "J. Calleri",
-   "time": "São Paulo",
-   "gols": 12
+   "gols": 14
   },
   {
    "posicao": 6,
    "jogador": "Renê",
    "time": "Vitória",
+   "gols": 13
+  },
+  {
+   "posicao": 7,
+   "jogador": "J. Calleri",
+   "time": "São Paulo",
    "gols": 12
   },
   {
@@ -62,6 +62,12 @@
    "jogador": "Matheus Pereira",
    "time": "Cruzeiro",
    "gols": 11
+  },
+  {
+   "posicao": 11,
+   "jogador": "Neymar",
+   "time": "Santos",
+   "gols": 10
   },
   {
    "posicao": 11,
@@ -88,39 +94,33 @@
    "gols": 10
   },
   {
-   "posicao": 15,
+   "posicao": 16,
    "jogador": "John Kennedy",
    "time": "Fluminense",
    "gols": 9
   },
   {
-   "posicao": 15,
+   "posicao": 16,
    "jogador": "Luciano",
    "time": "São Paulo",
    "gols": 9
   },
   {
-   "posicao": 15,
+   "posicao": 16,
    "jogador": "Pedro Rocha",
    "time": "Coritiba",
    "gols": 9
   },
   {
-   "posicao": 15,
+   "posicao": 16,
    "jogador": "Breno Lopes",
    "time": "Coritiba",
    "gols": 9
   },
   {
-   "posicao": 19,
+   "posicao": 20,
    "jogador": "J. Carrascal",
    "time": "Flamengo",
-   "gols": 8
-  },
-  {
-   "posicao": 19,
-   "jogador": "Neymar",
-   "time": "Santos",
    "gols": 8
   },
   {
@@ -189,7 +189,7 @@
    "posicao": 1,
    "jogador": "Josué",
    "time": "Coritiba",
-   "assistencias": 11
+   "assistencias": 12
   },
   {
    "posicao": 2,
