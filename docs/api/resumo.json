@@ -1,6 +1,6 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 19:05",
+ "atualizado_em": "29/11/2026 19:51",
  "fonte": "Opta (Stats Perform)",
  "rodada_atual": 37,
  "jogos_disputados": 366,
@@ -43,8 +43,8 @@
  ],
  "zona_sul_americana": [
   "Bahia",
-  "Santos",
   "Atlético MG",
+  "Santos",
   "Bragantino",
   "São Paulo",
   "Vasco"
@@ -78,7 +78,15 @@
    "mandante": "Corinthians",
    "visitante": "Grêmio",
    "situacao": "ao vivo",
-   "placar": "3 x 0"
+   "placar": "3 x 1"
+  },
+  {
+   "data": "29/11/2026 19:30",
+   "rodada": 37,
+   "mandante": "Atlético MG",
+   "visitante": "Vasco",
+   "situacao": "ao vivo",
+   "placar": "0 x 0"
   }
  ],
  "proxima_rodada": {
@@ -106,16 +114,17 @@
     "mandante": "Corinthians",
     "visitante": "Grêmio",
     "situacao": "ao vivo",
-    "placar": "3 x 0"
+    "placar": "3 x 1"
    },
    {
     "data": "29/11/2026 19:30",
     "rodada": 37,
     "mandante": "Atlético MG",
     "visitante": "Vasco",
-    "situacao": "a disputar"
+    "situacao": "ao vivo",
+    "placar": "0 x 0"
    }
   ]
  },
- "_impressao": "2178d85798db71e1"
+ "_impressao": "4fbf2a69b52457ad"
 }
