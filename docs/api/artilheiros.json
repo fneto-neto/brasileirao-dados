@@ -1,19 +1,19 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 16:34",
+ "atualizado_em": "29/11/2026 17:25",
  "fonte": "Opta (Stats Perform)",
  "artilheiros": [
+  {
+   "posicao": 1,
+   "jogador": "Pedro",
+   "time": "Flamengo",
+   "gols": 21
+  },
   {
    "posicao": 1,
    "jogador": "K. Viveros",
    "time": "Athletico PR",
    "gols": 21
-  },
-  {
-   "posicao": 2,
-   "jogador": "Pedro",
-   "time": "Flamengo",
-   "gols": 20
   },
   {
    "posicao": 3,

@@ -1,6 +1,6 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 16:34",
+ "atualizado_em": "29/11/2026 17:25",
  "fonte": "Opta (Stats Perform)",
  "rodada_atual": 37,
  "jogos_disputados": 364,
@@ -10,25 +10,25 @@
   "posicao": 1,
   "time": "Flamengo",
   "sigla": "FLA",
-  "pontos": 80,
+  "pontos": 81,
   "jogos": 37,
   "vitorias": 24,
-  "empates": 8,
-  "derrotas": 5,
-  "gols_pro": 74,
+  "empates": 9,
+  "derrotas": 4,
+  "gols_pro": 75,
   "gols_contra": 32,
-  "saldo": 42,
-  "aproveitamento": 72,
+  "saldo": 43,
+  "aproveitamento": 73,
   "zona": "Libertadores"
  },
  "artilheiro": {
-  "jogador": "K. Viveros",
-  "time": "Athletico PR",
+  "jogador": "Pedro",
+  "time": "Flamengo",
   "gols": 21
  },
  "melhor_ataque": {
   "time": "Flamengo",
-  "gols_pro": 74
+  "gols_pro": 75
  },
  "melhor_defesa": {
   "time": "Palmeiras",
@@ -43,11 +43,11 @@
  ],
  "zona_sul_americana": [
   "Bahia",
-  "Santos",
   "Atlético MG",
+  "Santos",
   "Bragantino",
   "São Paulo",
-  "Coritiba"
+  "Vasco"
  ],
  "zona_rebaixamento": [
   "Mirassol",
@@ -62,7 +62,7 @@
    "mandante": "Vitória",
    "visitante": "Santos",
    "situacao": "ao vivo",
-   "placar": "0 x 1"
+   "placar": "1 x 1"
   },
   {
    "data": "29/11/2026 16:00",
@@ -70,7 +70,7 @@
    "mandante": "Coritiba",
    "visitante": "Flamengo",
    "situacao": "ao vivo",
-   "placar": "1 x 0"
+   "placar": "1 x 1"
   }
  ],
  "proxima_rodada": {
@@ -82,7 +82,7 @@
     "mandante": "Vitória",
     "visitante": "Santos",
     "situacao": "ao vivo",
-    "placar": "0 x 1"
+    "placar": "1 x 1"
    },
    {
     "data": "29/11/2026 16:00",
@@ -90,7 +90,7 @@
     "mandante": "Coritiba",
     "visitante": "Flamengo",
     "situacao": "ao vivo",
-    "placar": "1 x 0"
+    "placar": "1 x 1"
    },
    {
     "data": "29/11/2026 18:30",
@@ -122,5 +122,5 @@
    }
   ]
  },
- "_impressao": "ba39add041d43543"
+ "_impressao": "0ff5bda29b3c1b5a"
 }

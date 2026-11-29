@@ -1,19 +1,19 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 16:34",
+ "atualizado_em": "29/11/2026 17:25",
  "fonte": "Opta (Stats Perform)",
  "posicao": 13,
  "time": "Vitória",
  "sigla": "VIT",
- "pontos": 44,
+ "pontos": 45,
  "jogos": 37,
  "vitorias": 12,
- "empates": 8,
- "derrotas": 17,
- "gols_pro": 42,
+ "empates": 9,
+ "derrotas": 16,
+ "gols_pro": 43,
  "gols_contra": 55,
- "saldo": -13,
- "aproveitamento": 40,
+ "saldo": -12,
+ "aproveitamento": 41,
  "zona": "Meio da tabela",
  "proximos_jogos": [
   {
@@ -22,7 +22,7 @@
    "mandante": "Vitória",
    "visitante": "Santos",
    "situacao": "ao vivo",
-   "placar": "0 x 1",
+   "placar": "1 x 1",
    "mando": "casa",
    "adversario": "Santos"
   },
@@ -112,7 +112,7 @@
   },
   {
    "jogador": "Gabriel Baralhas",
-   "gols": 3
+   "gols": 4
   }
  ]
 }
