@@ -1,6 +1,6 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "28/11/2026 21:41",
+ "atualizado_em": "28/11/2026 22:56",
  "fonte": "Opta (Stats Perform)",
  "posicao": 6,
  "time": "Bahia",
@@ -10,8 +10,8 @@
  "vitorias": 15,
  "empates": 12,
  "derrotas": 10,
- "gols_pro": 51,
- "gols_contra": 46,
+ "gols_pro": 52,
+ "gols_contra": 47,
  "saldo": 5,
  "aproveitamento": 51,
  "zona": "Sul-Americana",
@@ -22,7 +22,7 @@
    "mandante": "Botafogo",
    "visitante": "Bahia",
    "situacao": "ao vivo",
-   "placar": "0 x 1",
+   "placar": "1 x 2",
    "mando": "fora",
    "adversario": "Botafogo"
   },
