@@ -1,19 +1,19 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 19:51",
+ "atualizado_em": "29/11/2026 20:29",
  "fonte": "Opta (Stats Perform)",
- "posicao": 11,
+ "posicao": 10,
  "time": "Vasco",
  "sigla": "VAS",
- "pontos": 48,
+ "pontos": 50,
  "jogos": 37,
- "vitorias": 13,
- "empates": 9,
+ "vitorias": 14,
+ "empates": 8,
  "derrotas": 15,
- "gols_pro": 47,
+ "gols_pro": 48,
  "gols_contra": 52,
- "saldo": -5,
- "aproveitamento": 43,
+ "saldo": -4,
+ "aproveitamento": 45,
  "zona": "Sul-Americana",
  "proximos_jogos": [
   {
@@ -22,7 +22,7 @@
    "mandante": "Atlético MG",
    "visitante": "Vasco",
    "situacao": "ao vivo",
-   "placar": "0 x 0",
+   "placar": "0 x 1",
    "mando": "fora",
    "adversario": "Atlético MG"
   },
@@ -99,6 +99,10 @@
    "gols": 6
   },
   {
+   "jogador": "Bruno Duarte",
+   "gols": 5
+  },
+  {
    "jogador": "A. Gómez",
    "gols": 5
   },
@@ -108,10 +112,6 @@
   },
   {
    "jogador": "David",
-   "gols": 4
-  },
-  {
-   "jogador": "Bruno Duarte",
    "gols": 4
   }
  ]
