@@ -1,6 +1,6 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 18:16",
+ "atualizado_em": "29/11/2026 19:05",
  "fonte": "Opta (Stats Perform)",
  "artilheiros": [
   {
@@ -119,60 +119,60 @@
   },
   {
    "posicao": 20,
+   "jogador": "Kaio César",
+   "time": "Corinthians",
+   "gols": 8
+  },
+  {
+   "posicao": 20,
    "jogador": "J. Carrascal",
    "time": "Flamengo",
    "gols": 8
   },
   {
-   "posicao": 21,
-   "jogador": "Kaio César",
-   "time": "Corinthians",
-   "gols": 7
+   "posicao": 20,
+   "jogador": "Eduardo",
+   "time": "Mirassol",
+   "gols": 8
   },
   {
-   "posicao": 21,
+   "posicao": 23,
    "jogador": "J. Arias",
    "time": "Palmeiras",
    "gols": 7
   },
   {
-   "posicao": 21,
+   "posicao": 23,
    "jogador": "Lucas Barbosa",
    "time": "Bragantino",
    "gols": 7
   },
   {
-   "posicao": 21,
+   "posicao": 23,
    "jogador": "J. Carbonero",
    "time": "Internacional",
    "gols": 7
   },
   {
-   "posicao": 21,
-   "jogador": "Eduardo",
-   "time": "Mirassol",
-   "gols": 7
-  },
-  {
-   "posicao": 21,
+   "posicao": 23,
    "jogador": "Arthur Cabral",
    "time": "Botafogo",
    "gols": 7
   },
   {
-   "posicao": 21,
+   "posicao": 23,
    "jogador": "S. Mendoza",
    "time": "Athletico PR",
    "gols": 7
   },
   {
-   "posicao": 21,
+   "posicao": 23,
    "jogador": "J. Savarino",
    "time": "Fluminense",
    "gols": 7
   },
   {
-   "posicao": 21,
+   "posicao": 23,
    "jogador": "Lucas Paquetá",
    "time": "Flamengo",
    "gols": 7
@@ -264,61 +264,61 @@
    "assistencias": 6
   },
   {
-   "posicao": 14,
+   "posicao": 13,
+   "jogador": "Igor Formiga",
+   "time": "Mirassol",
+   "assistencias": 6
+  },
+  {
+   "posicao": 15,
    "jogador": "L. Acosta",
    "time": "Fluminense",
    "assistencias": 5
   },
   {
-   "posicao": 14,
+   "posicao": 15,
    "jogador": "Alerrandro",
    "time": "Internacional",
    "assistencias": 5
   },
   {
-   "posicao": 14,
+   "posicao": 15,
    "jogador": "G. Benavídez",
    "time": "Athletico PR",
    "assistencias": 5
   },
   {
-   "posicao": 14,
+   "posicao": 15,
    "jogador": "Rodrigo Nestor",
    "time": "Bahia",
    "assistencias": 5
   },
   {
-   "posicao": 14,
+   "posicao": 15,
    "jogador": "Alesson",
    "time": "Mirassol",
    "assistencias": 5
   },
   {
-   "posicao": 14,
+   "posicao": 15,
    "jogador": "L. Esquivel",
    "time": "Athletico PR",
    "assistencias": 5
   },
   {
-   "posicao": 14,
+   "posicao": 15,
    "jogador": "Á. Montoro",
    "time": "Botafogo",
    "assistencias": 5
   },
   {
-   "posicao": 14,
+   "posicao": 15,
    "jogador": "H. Mosquera",
    "time": "Bragantino",
    "assistencias": 5
   },
   {
-   "posicao": 14,
-   "jogador": "Igor Formiga",
-   "time": "Mirassol",
-   "assistencias": 5
-  },
-  {
-   "posicao": 14,
+   "posicao": 15,
    "jogador": "J. Rodríguez",
    "time": "Vasco",
    "assistencias": 5
