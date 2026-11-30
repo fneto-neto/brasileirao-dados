@@ -1,6 +1,6 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 21:19",
+ "atualizado_em": "29/11/2026 22:47",
  "fonte": "Opta (Stats Perform)",
  "posicao": 10,
  "time": "Vasco",
@@ -17,16 +17,6 @@
  "zona": "Sul-Americana",
  "proximos_jogos": [
   {
-   "data": "29/11/2026 19:30",
-   "rodada": 37,
-   "mandante": "Atlético MG",
-   "visitante": "Vasco",
-   "situacao": "ao vivo",
-   "placar": "0 x 2",
-   "mando": "fora",
-   "adversario": "Atlético MG"
-  },
-  {
    "data": "02/12/2026 21:30",
    "rodada": 38,
    "mandante": "Vasco",
@@ -37,6 +27,17 @@
   }
  ],
  "ultimos_jogos": [
+  {
+   "data": "29/11/2026 19:30",
+   "rodada": 37,
+   "mandante": "Atlético MG",
+   "visitante": "Vasco",
+   "situacao": "encerrado",
+   "placar": "0 x 2",
+   "mando": "fora",
+   "adversario": "Atlético MG",
+   "resultado": "vitória"
+  },
   {
    "data": "22/11/2026 19:30",
    "rodada": 36,
@@ -80,17 +81,6 @@
    "mando": "fora",
    "adversario": "Athletico PR",
    "resultado": "vitória"
-  },
-  {
-   "data": "29/10/2026 20:00",
-   "rodada": 33,
-   "mandante": "Vasco",
-   "visitante": "Flamengo",
-   "situacao": "encerrado",
-   "placar": "1 x 4",
-   "mando": "casa",
-   "adversario": "Flamengo",
-   "resultado": "derrota"
   }
  ],
  "artilheiros_do_time": [

@@ -1,10 +1,10 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 21:19",
+ "atualizado_em": "29/11/2026 22:47",
  "fonte": "Opta (Stats Perform)",
  "rodada_atual": 37,
- "jogos_disputados": 369,
- "gols": 983,
+ "jogos_disputados": 370,
+ "gols": 985,
  "media_gols_por_jogo": 2.66,
  "lider": {
   "posicao": 1,
@@ -55,28 +55,81 @@
   "Remo",
   "Chapecoense"
  ],
- "ao_vivo": [
-  {
-   "data": "29/11/2026 19:30",
-   "rodada": 37,
-   "mandante": "Atlético MG",
-   "visitante": "Vasco",
-   "situacao": "ao vivo",
-   "placar": "0 x 2"
-  }
- ],
+ "ao_vivo": [],
  "proxima_rodada": {
-  "rodada": 37,
+  "rodada": 38,
   "jogos": [
    {
-    "data": "29/11/2026 19:30",
-    "rodada": 37,
-    "mandante": "Atlético MG",
-    "visitante": "Vasco",
-    "situacao": "ao vivo",
-    "placar": "0 x 2"
+    "data": "02/12/2026 21:30",
+    "rodada": 38,
+    "mandante": "Remo",
+    "visitante": "Corinthians",
+    "situacao": "a disputar"
+   },
+   {
+    "data": "02/12/2026 21:30",
+    "rodada": 38,
+    "mandante": "Bahia",
+    "visitante": "Atlético MG",
+    "situacao": "a disputar"
+   },
+   {
+    "data": "02/12/2026 21:30",
+    "rodada": 38,
+    "mandante": "Athletico PR",
+    "visitante": "São Paulo",
+    "situacao": "a disputar"
+   },
+   {
+    "data": "02/12/2026 21:30",
+    "rodada": 38,
+    "mandante": "Grêmio",
+    "visitante": "Mirassol",
+    "situacao": "a disputar"
+   },
+   {
+    "data": "02/12/2026 21:30",
+    "rodada": 38,
+    "mandante": "Cruzeiro",
+    "visitante": "Internacional",
+    "situacao": "a disputar"
+   },
+   {
+    "data": "02/12/2026 21:30",
+    "rodada": 38,
+    "mandante": "Bragantino",
+    "visitante": "Fluminense",
+    "situacao": "a disputar"
+   },
+   {
+    "data": "02/12/2026 21:30",
+    "rodada": 38,
+    "mandante": "Palmeiras",
+    "visitante": "Coritiba",
+    "situacao": "a disputar"
+   },
+   {
+    "data": "02/12/2026 21:30",
+    "rodada": 38,
+    "mandante": "Santos",
+    "visitante": "Botafogo",
+    "situacao": "a disputar"
+   },
+   {
+    "data": "02/12/2026 21:30",
+    "rodada": 38,
+    "mandante": "Vasco",
+    "visitante": "Vitória",
+    "situacao": "a disputar"
+   },
+   {
+    "data": "02/12/2026 21:30",
+    "rodada": 38,
+    "mandante": "Flamengo",
+    "visitante": "Chapecoense",
+    "situacao": "a disputar"
    }
   ]
  },
- "_impressao": "41c9e0fdbbae5505"
+ "_impressao": "3ef70dbfeb6cb1c6"
 }
