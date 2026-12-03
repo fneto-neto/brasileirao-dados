@@ -1,6 +1,6 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "02/12/2026 23:51",
+ "atualizado_em": "03/12/2026 07:02",
  "fonte": "Opta (Stats Perform)",
  "rodada_atual": 38,
  "jogos_disputados": 380,
@@ -39,15 +39,18 @@
   "Palmeiras",
   "Cruzeiro",
   "Fluminense",
-  "Bahia"
- ],
- "zona_sul_americana": [
+  "Bahia",
   "Athletico PR",
   "Santos",
+  "Grêmio"
+ ],
+ "zona_sul_americana": [
   "Bragantino",
   "Vasco",
   "Atlético MG",
-  "São Paulo"
+  "São Paulo",
+  "Corinthians",
+  "Coritiba"
  ],
  "zona_rebaixamento": [
   "Botafogo",
@@ -60,5 +63,5 @@
   "rodada": 0,
   "jogos": []
  },
- "_impressao": "12d1ef1a77a6b11a"
+ "_impressao": "619ebd8eb01c4908"
 }
