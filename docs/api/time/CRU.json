@@ -1,32 +1,33 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 22:47",
+ "atualizado_em": "02/12/2026 23:51",
  "fonte": "Opta (Stats Perform)",
  "posicao": 3,
  "time": "Cruzeiro",
  "sigla": "CRU",
- "pontos": 69,
- "jogos": 37,
- "vitorias": 21,
+ "pontos": 72,
+ "jogos": 38,
+ "vitorias": 22,
  "empates": 6,
  "derrotas": 10,
- "gols_pro": 60,
- "gols_contra": 50,
- "saldo": 10,
- "aproveitamento": 62,
+ "gols_pro": 63,
+ "gols_contra": 52,
+ "saldo": 11,
+ "aproveitamento": 63,
  "zona": "Libertadores",
- "proximos_jogos": [
+ "proximos_jogos": [],
+ "ultimos_jogos": [
   {
    "data": "02/12/2026 21:30",
    "rodada": 38,
    "mandante": "Cruzeiro",
    "visitante": "Internacional",
-   "situacao": "a disputar",
+   "situacao": "encerrado",
+   "placar": "3 x 2",
    "mando": "casa",
-   "adversario": "Internacional"
-  }
- ],
- "ultimos_jogos": [
+   "adversario": "Internacional",
+   "resultado": "vitória"
+  },
   {
    "data": "27/11/2026 20:00",
    "rodada": 37,
@@ -70,23 +71,12 @@
    "mando": "casa",
    "adversario": "Bahia",
    "resultado": "vitória"
-  },
-  {
-   "data": "29/10/2026 19:30",
-   "rodada": 33,
-   "mandante": "Atlético MG",
-   "visitante": "Cruzeiro",
-   "situacao": "encerrado",
-   "placar": "0 x 1",
-   "mando": "fora",
-   "adversario": "Atlético MG",
-   "resultado": "vitória"
   }
  ],
  "artilheiros_do_time": [
   {
    "jogador": "Kaio Jorge",
-   "gols": 15
+   "gols": 16
   },
   {
    "jogador": "Matheus Pereira",
@@ -101,7 +91,7 @@
    "gols": 4
   },
   {
-   "jogador": "N. Villarreal",
+   "jogador": "Wesley",
    "gols": 3
   }
  ]

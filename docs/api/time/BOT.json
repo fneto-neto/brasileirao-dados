@@ -1,32 +1,33 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 22:47",
+ "atualizado_em": "02/12/2026 23:51",
  "fonte": "Opta (Stats Perform)",
- "posicao": 16,
+ "posicao": 17,
  "time": "Botafogo",
  "sigla": "BOT",
  "pontos": 43,
- "jogos": 37,
+ "jogos": 38,
  "vitorias": 11,
  "empates": 10,
- "derrotas": 16,
+ "derrotas": 17,
  "gols_pro": 48,
- "gols_contra": 60,
- "saldo": -12,
- "aproveitamento": 39,
- "zona": "Meio da tabela",
- "proximos_jogos": [
+ "gols_contra": 64,
+ "saldo": -16,
+ "aproveitamento": 38,
+ "zona": "Rebaixamento",
+ "proximos_jogos": [],
+ "ultimos_jogos": [
   {
    "data": "02/12/2026 21:30",
    "rodada": 38,
    "mandante": "Santos",
    "visitante": "Botafogo",
-   "situacao": "a disputar",
+   "situacao": "encerrado",
+   "placar": "4 x 0",
    "mando": "fora",
-   "adversario": "Santos"
-  }
- ],
- "ultimos_jogos": [
+   "adversario": "Santos",
+   "resultado": "derrota"
+  },
   {
    "data": "28/11/2026 21:00",
    "rodada": 37,
@@ -70,17 +71,6 @@
    "mando": "casa",
    "adversario": "Atlético MG",
    "resultado": "vitória"
-  },
-  {
-   "data": "28/10/2026 21:30",
-   "rodada": 33,
-   "mandante": "Remo",
-   "visitante": "Botafogo",
-   "situacao": "encerrado",
-   "placar": "2 x 1",
-   "mando": "fora",
-   "adversario": "Remo",
-   "resultado": "derrota"
   }
  ],
  "artilheiros_do_time": [

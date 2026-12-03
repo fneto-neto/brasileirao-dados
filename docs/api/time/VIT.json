@@ -1,32 +1,33 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 22:47",
+ "atualizado_em": "02/12/2026 23:51",
  "fonte": "Opta (Stats Perform)",
- "posicao": 13,
+ "posicao": 14,
  "time": "Vitória",
  "sigla": "VIT",
  "pontos": 44,
- "jogos": 37,
+ "jogos": 38,
  "vitorias": 12,
  "empates": 8,
- "derrotas": 17,
+ "derrotas": 18,
  "gols_pro": 44,
- "gols_contra": 57,
- "saldo": -13,
- "aproveitamento": 40,
+ "gols_contra": 60,
+ "saldo": -16,
+ "aproveitamento": 39,
  "zona": "Meio da tabela",
- "proximos_jogos": [
+ "proximos_jogos": [],
+ "ultimos_jogos": [
   {
    "data": "02/12/2026 21:30",
    "rodada": 38,
    "mandante": "Vasco",
    "visitante": "Vitória",
-   "situacao": "a disputar",
+   "situacao": "encerrado",
+   "placar": "3 x 0",
    "mando": "fora",
-   "adversario": "Vasco"
-  }
- ],
- "ultimos_jogos": [
+   "adversario": "Vasco",
+   "resultado": "derrota"
+  },
   {
    "data": "29/11/2026 16:00",
    "rodada": 37,
@@ -69,17 +70,6 @@
    "placar": "0 x 3",
    "mando": "casa",
    "adversario": "Fluminense",
-   "resultado": "derrota"
-  },
-  {
-   "data": "31/10/2026 16:00",
-   "rodada": 33,
-   "mandante": "Coritiba",
-   "visitante": "Vitória",
-   "situacao": "encerrado",
-   "placar": "2 x 0",
-   "mando": "fora",
-   "adversario": "Coritiba",
    "resultado": "derrota"
   }
  ],

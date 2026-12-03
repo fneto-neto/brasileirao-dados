@@ -1,32 +1,33 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 22:47",
+ "atualizado_em": "02/12/2026 23:51",
  "fonte": "Opta (Stats Perform)",
  "posicao": 20,
  "time": "Chapecoense",
  "sigla": "CHA",
- "pontos": 24,
- "jogos": 37,
+ "pontos": 25,
+ "jogos": 38,
  "vitorias": 5,
- "empates": 9,
+ "empates": 10,
  "derrotas": 23,
  "gols_pro": 37,
  "gols_contra": 74,
  "saldo": -37,
  "aproveitamento": 22,
  "zona": "Rebaixamento",
- "proximos_jogos": [
+ "proximos_jogos": [],
+ "ultimos_jogos": [
   {
    "data": "02/12/2026 21:30",
    "rodada": 38,
    "mandante": "Flamengo",
    "visitante": "Chapecoense",
-   "situacao": "a disputar",
+   "situacao": "encerrado",
+   "placar": "0 x 0",
    "mando": "fora",
-   "adversario": "Flamengo"
-  }
- ],
- "ultimos_jogos": [
+   "adversario": "Flamengo",
+   "resultado": "empate"
+  },
   {
    "data": "24/11/2026 18:00",
    "rodada": 37,
@@ -69,17 +70,6 @@
    "placar": "0 x 2",
    "mando": "casa",
    "adversario": "Vasco",
-   "resultado": "derrota"
-  },
-  {
-   "data": "03/11/2026 19:30",
-   "rodada": 34,
-   "mandante": "Chapecoense",
-   "visitante": "Mirassol",
-   "situacao": "encerrado",
-   "placar": "1 x 2",
-   "mando": "casa",
-   "adversario": "Mirassol",
    "resultado": "derrota"
   }
  ],

@@ -1,32 +1,33 @@
 {
  "campeonato": "Brasileirão Série A 2026",
- "atualizado_em": "29/11/2026 22:47",
+ "atualizado_em": "02/12/2026 23:51",
  "fonte": "Opta (Stats Perform)",
- "posicao": 9,
+ "posicao": 8,
  "time": "Bragantino",
  "sigla": "RBB",
- "pontos": 50,
- "jogos": 37,
- "vitorias": 14,
+ "pontos": 53,
+ "jogos": 38,
+ "vitorias": 15,
  "empates": 8,
  "derrotas": 15,
- "gols_pro": 46,
- "gols_contra": 42,
- "saldo": 4,
- "aproveitamento": 45,
+ "gols_pro": 48,
+ "gols_contra": 43,
+ "saldo": 5,
+ "aproveitamento": 46,
  "zona": "Sul-Americana",
- "proximos_jogos": [
+ "proximos_jogos": [],
+ "ultimos_jogos": [
   {
    "data": "02/12/2026 21:30",
    "rodada": 38,
    "mandante": "Bragantino",
    "visitante": "Fluminense",
-   "situacao": "a disputar",
+   "situacao": "encerrado",
+   "placar": "2 x 1",
    "mando": "casa",
-   "adversario": "Fluminense"
-  }
- ],
- "ultimos_jogos": [
+   "adversario": "Fluminense",
+   "resultado": "vitória"
+  },
   {
    "data": "29/11/2026 18:30",
    "rodada": 37,
@@ -70,34 +71,23 @@
    "mando": "casa",
    "adversario": "Santos",
    "resultado": "vitória"
-  },
-  {
-   "data": "28/10/2026 19:30",
-   "rodada": 33,
-   "mandante": "Bragantino",
-   "visitante": "Chapecoense",
-   "situacao": "encerrado",
-   "placar": "3 x 0",
-   "mando": "casa",
-   "adversario": "Chapecoense",
-   "resultado": "vitória"
   }
  ],
  "artilheiros_do_time": [
   {
    "jogador": "Lucas Barbosa",
-   "gols": 7
+   "gols": 8
   },
   {
    "jogador": "I. Pitta",
    "gols": 5
   },
   {
-   "jogador": "Eduardo Sasha",
-   "gols": 3
+   "jogador": "Juninho Capixaba",
+   "gols": 4
   },
   {
-   "jogador": "Juninho Capixaba",
+   "jogador": "Eduardo Sasha",
    "gols": 3
   },
   {
